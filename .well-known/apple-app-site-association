@@ -1,0 +1,23 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "MUN2XFY4Z6.com.mySpa.acnestudio",
+        "paths": [
+          "/universal",
+          "/universal.html",
+          "/universal.html/*",
+          "/app/*",
+          "/*",
+          "*"
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "MUN2XFY4Z6.com.mySpa.acnestudio"
+    ]
+  }
+}

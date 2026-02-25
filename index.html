@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <title>ACNE STUDIO BY PMT – Phòng khám điều trị mụn và sẹo rỗ chuẩn y khoa</title>
+  <meta name="description"
+    content="Acne Studio by PMT được bảo trợ chuyên môn bởi Bác sĩ CKII Phạm Minh Trường với hơn 15 năm kinh nghiệm trong lĩnh vực thẩm mỹ nội khoa. Dưới sự dẫn dắt của bác sĩ Trường, Acne Studio quy tụ đội ngũ bác sĩ da liễu giàu kinh nghiệm và tận tâm. Các bác sĩ liên tục cập nhật các phương pháp điều trị tiên tiến, giúp khách hàng tiếp cận công nghệ mới nhất, với liệu trình an toàn và hiệu quả cao.
+
+Tại Acne Studio by PMT, công nghệ cao là chìa khóa mang lại kết quả điều trị vượt trội. Mỗi công nghệ đều được lựa chọn và kiểm chứng lâm sàng, giúp tác động chính xác đến từng lớp da, kích thích tăng sinh collagen, tái cấu trúc da, kiểm soát dầu nhờn và giảm viêm. Nhờ đó, quá trình điều trị không chỉ hiệu quả mà còn an toàn, ít xâm lấn và rút ngắn thời gian phục hồi.
+
+Mỗi làn da có đặc điểm riêng, vì vậy Acne Studio không áp dụng phác đồ chung. Dựa trên kết quả khám da chuyên sâu, bác sĩ sẽ xây dựng liệu trình phù hợp với tình trạng da, mức độ tổn thương và cơ địa từng người. Bạn sẽ không còn lo lắng về da phản ứng không mong muốn hoặc điều trị không đạt kỳ vọng.
+
+Ứng dụng Acne Studio – Tiện lợi, nhanh chóng, chuyên nghiệp
+
+Bạn có thể dễ dàng đặt lịch hẹn trực tiếp tại Acne Studio by PMT ngay trên ứng dụng, tiết kiệm thời gian và tối ưu trải nghiệm chăm sóc da.
+
+Ứng dụng cung cấp danh mục dịch vụ chi tiết, giúp bạn tham khảo và chọn liệu trình phù hợp.
+
+Ngoài ra, bạn còn có thể mua sắm sản phẩm dược mỹ phẩm chính hãng, được kiểm định kỹ lưỡng, hỗ trợ điều trị hiệu quả và duy trì làn da khỏe đẹp lâu dài." />
+  <link rel="icon" href="./assets/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, user-scalable=no" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:image" content="./assets/cover.png" />
+
+  <meta name="theme-color" content="#000000" />
+  <meta name="format-detection" content="telephone=yes">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #55c691 0%, #205C40 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      background: white;
+      border-radius: 24px;
+      padding: 40px;
+      text-align: center;
+      max-width: 400px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .logo {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 20px;
+    }
+
+    h1 {
+      color: #333;
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    .spinner {
+      width: 40px;
+      height: 40px;
+      margin: 20px auto;
+      border: 4px solid rgba(254, 201, 63, 0.3);
+      border-radius: 50%;
+      border-top-color: #fec93f;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+      display: block;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #205C40 0%, #205C40 100%);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: #f0f0f0;
+      color: #333;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="./assets/apple-touch-icon.png" alt="beautyx" style="width: 100%; height: 100%; object-fit: contain;">
+    </div>
+    <h1>Đang mở ứng dụng...</h1>
+    <p id="message">Vui lòng đợi trong giây lát</p>
+    <div class="spinner"></div>
+
+    <div class="buttons" id="fallbackButtons" style="display: none;">
+      <a href="https://onelink.to/4x3thw" class="btn btn-primary">Tải ứng dụng</a>
+      <a href="/" class="btn btn-secondary">Về trang chủ</a>
+    </div>
+  </div>
+
+  <script>
+    // Universal Link Handler - Safari Compatible
+    (function () {
+      // Analytics & Tracking
+      const logStoreRedirect = (platform, url, params) => {
+        // Extract organization_id from URL parameters
+        const payloadType = params.payload_type;
+        const payloadId = params.payload_id;
+        const organizationId = (payloadType === 'organization' && payloadId) ? parseInt(payloadId) : null;
+
+        const logData = {
+          timestamp: new Date().toISOString(),
+          platform: platform, // 'iOS' or 'Android'
+          store: platform === 'iOS' ? 'App Store' : 'Google Play',
+          redirectUrl: url,
+          userAgent: navigator.userAgent,
+          referrer: document.referrer,
+          queryParams: params,
+          screenSize: `${window.screen.width}x${window.screen.height}`,
+          language: navigator.language
+        };
+
+        // Log to console
+        console.log('📊 Store Redirect:', logData);
+
+        // Prepare tracking data for backend
+        const trackingData = {
+          bundle: "com.mySpa.acnestudio",
+          app_name: "GMUP",
+          organization_id: organizationId,
+          platform: platform.toUpperCase(), // 'IOS' or 'ANDROID'
+          trackings: JSON.stringify(logData),
+          event_type: "INSTALL APP"
+        };
+
+        console.log('📤 Sending tracking data:', trackingData);
+
+        // Send to analytics endpoint (if available)
+        // if (typeof fetch !== 'undefined') {
+        //     fetch('https://api.myspa.vn/v1/statistics/tracking-install-application', {
+        //         method: 'POST',
+        //         headers: {
+        //             'Content-Type': 'application/json',
+        //         },
+        //         body: JSON.stringify(trackingData)
+        //     })
+        //         .then(response => {
+        //             console.log('✅ Tracking response status:', response.status);
+        //             return response.json();
+        //         })
+        //         .then(data => {
+        //             console.log('✅ Tracking response data:', data);
+        //         })
+        //         .catch(err => console.log('❌ Analytics log failed:', err));
+        // }
+
+        // Google Analytics (if available)
+        // if (typeof gtag !== 'undefined') {
+        //     gtag('event', 'store_redirect', {
+        //         event_category: 'Universal Link',
+        //         event_label: platform,
+        //         value: 1
+        //     });
+        // }
+
+        // Facebook Pixel (if available)
+        // if (typeof fbq !== 'undefined') {
+        //     fbq('track', 'ViewContent', {
+        //         content_name: 'Store Redirect',
+        //         content_category: platform
+        //     });
+        // }
+
+        // Store in localStorage for tracking
+        try {
+          const redirects = JSON.parse(localStorage.getItem('beautyx_redirects') || '[]');
+          redirects.push({
+            timestamp: logData.timestamp,
+            platform: platform
+          });
+          // Keep only last 100 redirects
+          if (redirects.length > 100) redirects.shift();
+          localStorage.setItem('beautyx_redirects', JSON.stringify(redirects));
+        } catch (e) {
+          console.log('localStorage not available');
+        }
+      };
+
+      // Get path and query params
+      const params = new URLSearchParams(window.location.search);
+      const path = window.location.pathname.replace('/universal.html', '').replace('/universal', '');
+      const fullPath = path + window.location.search;
+
+      // Deep link configuration
+      const deepLink = 'acnestudio://app' + fullPath;
+      const iosStore = "https://apps.apple.com/vn/app/acne-studio/id6744350294?l=vi";
+      const androidStore = "https://play.google.com/store/apps/details?id=com.mySpa.acnestudio";
+
+      // Detect platform
+      const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+      const isAndroid = /Android/i.test(navigator.userAgent);
+      const isSafari = /Safari/i.test(navigator.userAgent) && !/Chrome/i.test(navigator.userAgent);
+      const fallbackUrl = isAndroid ? androidStore : iosStore;
+      const platform = isAndroid ? 'Android' : 'iOS';
+
+      let didHide = false;
+      let attemptedOpen = false;
+
+      const cleanup = () => {
+        document.removeEventListener("visibilitychange", visHandler);
+        window.removeEventListener("pagehide", onHide);
+        window.removeEventListener("blur", onHide);
+      };
+
+      const onHide = () => {
+        didHide = true;
+        cleanup();
+      };
+
+      const visHandler = () => {
+        if (document.visibilityState === "hidden") {
+          onHide();
+        }
+      };
+
+      const showFallback = () => {
+        document.getElementById('message').textContent = 'Không thể mở ứng dụng';
+        document.getElementById('fallbackButtons').style.display = 'flex';
+        document.querySelector('.spinner').style.display = 'none';
+      };
+
+      // Try to open app
+      const tryOpenApp = () => {
+        if (attemptedOpen) return;
+        attemptedOpen = true;
+
+        // Send tracking immediately when page loads (before attempting to open app)
+        // This ensures tracking works even if app opens successfully
+        logStoreRedirect(platform, fallbackUrl, Object.fromEntries(params));
+
+        // Listen for visibility changes
+        document.addEventListener("visibilitychange", visHandler);
+        window.addEventListener("pagehide", onHide);
+        window.addEventListener("blur", onHide);
+
+        // iOS Safari - use different approach
+        if (isIOS && isSafari) {
+          // Create invisible iframe for deep link
+          const iframe = document.createElement('iframe');
+          iframe.style.display = 'none';
+          iframe.src = deepLink;
+          document.body.appendChild(iframe);
+
+          // Fallback after delay
+          setTimeout(() => {
+            cleanup();
+            if (!didHide) {
+              logStoreRedirect(platform, fallbackUrl, Object.fromEntries(params));
+              window.location.href = fallbackUrl;
+            }
+          }, 2500);
+        }
+        // iOS other browsers
+        else if (isIOS) {
+          window.location.href = deepLink;
+
+          setTimeout(() => {
+            cleanup();
+            if (!didHide) {
+              logStoreRedirect(platform, fallbackUrl, Object.fromEntries(params));
+              window.location.href = fallbackUrl;
+            }
+          }, 2000);
+        }
+        // Android
+        else if (isAndroid) {
+          // Try intent first
+          const intent = 'intent://app' + fullPath + '#Intent;scheme=beautyx;package=com.mySpa.acnestudio;end';
+          window.location.href = intent;
+
+          setTimeout(() => {
+            cleanup();
+            if (!didHide) {
+              logStoreRedirect(platform, fallbackUrl, Object.fromEntries(params));
+              window.location.href = fallbackUrl;
+            }
+          }, 2000);
+        }
+        // Desktop or other
+        else {
+          showFallback();
+        }
+
+        // Show fallback UI after timeout
+        setTimeout(() => {
+          if (!didHide) {
+            showFallback();
+          }
+        }, 3000);
+      };
+
+      // Auto-open on page load
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', tryOpenApp);
+      } else {
+        setTimeout(tryOpenApp, 100);
+      }
+
+      // Debug logging
+      console.log('Universal Link Debug:', {
+        deepLink: deepLink,
+        fullPath: fullPath,
+        isIOS: isIOS,
+        isAndroid: isAndroid,
+        isSafari: isSafari,
+        fallbackUrl: fallbackUrl,
+        userAgent: navigator.userAgent
+      });
+    })();
+  </script>
+</body>
+
+</html>
